@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/cAhyoung/shipda_bingo.wiki.git">Home</a></h1>
+<h1>[[Home]]</h1>
 
 <h1>🌏 Code</h1>
     <ul>
