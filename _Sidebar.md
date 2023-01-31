@@ -9,7 +9,7 @@
         <li><a href="">▶️ Mypage</a></li>
     </ul>
 
-<h1>🌏 Design</h1>
+<h1>🎨 Design</h1>
     <ul>
         <li><a href="">📧 Login, Sign up</a></li>
         <li><a href="">😱 Find Id, Pw</a></li>
