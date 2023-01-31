@@ -13,7 +13,7 @@
     <ul>
         <li>📧 [[Login, Sign up Design]]</li>
         <li>😱 [[Find Id, Pw Design]]</li>
-        <li>⏹️ [[Bingo Design]]</li>
+        <li>⏹️ [[Bingo_Design]]</li>
         <li>🏠 [[Home_Design]]</li>  
         <li>▶️ [[Mypage_Design]]</li>
     </ul>    
