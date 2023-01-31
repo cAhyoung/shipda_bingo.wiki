@@ -2,13 +2,13 @@
 
 # 빙고 상단
 
-![빙고상단](https://user-images.githubusercontent.com/93758304/215695868-ca046fa0-ed08-400c-9757-2702042cd403.png width="180")
+![빙고상단](https://user-images.githubusercontent.com/93758304/215695868-ca046fa0-ed08-400c-9757-2702042cd403.png){: width="180"}
 
 우리 앱의 이름인 '쉽다빙고'의 뜻을 크게 적어, 우리가 전하고자하는 주제를 확실히 하였음
 
 # 빙고판
 
-![빙고판](https://user-images.githubusercontent.com/93758304/215695887-b9e004e3-efe5-4c87-a8e7-8e9820881e79.png width="180")
+![빙고판](https://user-images.githubusercontent.com/93758304/215695887-b9e004e3-efe5-4c87-a8e7-8e9820881e79.png ){: width="180"}
 
 각각의 챌린지 내용을 클릭하면 동그라미가 나옴 
 
@@ -16,7 +16,7 @@
 
 # 빙고 도장
 
-![빙고도장](https://user-images.githubusercontent.com/93758304/215695904-8789361c-e7a4-4e0f-a46e-aed9a2b5ec52.png width="180")
+![빙고도장](https://user-images.githubusercontent.com/93758304/215695904-8789361c-e7a4-4e0f-a46e-aed9a2b5ec52.png){: width="180"}
 
 빙고 달성시 칭찬 도장이 찍혀 성취감을 높일 수 있음
 
