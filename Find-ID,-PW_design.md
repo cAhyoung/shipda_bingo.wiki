@@ -1,5 +1,5 @@
 # 아이디 찾기
-## <img width="180" alt="스크린샷 2023-01-31 오후 5 55 45" src="https://user-images.githubusercontent.com/113918499/215713985-6cebb186-3df9-47ad-9215-58bdfec38971.png"> <img width="180" alt="스크린샷 2023-01-31 오후 5 57 41" src="https://user-images.githubusercontent.com/113918499/215714369-3ee6a995-1921-4277-9931-e0222de9e877.png">
+## <img width="200" alt="스크린샷 2023-01-31 오후 5 55 45" src="https://user-images.githubusercontent.com/113918499/215713985-6cebb186-3df9-47ad-9215-58bdfec38971.png"> <img width="200" alt="스크린샷 2023-01-31 오후 5 57 41" src="https://user-images.githubusercontent.com/113918499/215714369-3ee6a995-1921-4277-9931-e0222de9e877.png">
 
 
 이메일
@@ -9,7 +9,7 @@
   - 이메일 양식에 맞지 않게 입력 시, **"이메일을 정확히 입력해주세요."**
 
 # 비밀번호 찾기
-## <img width="180" alt="스크린샷 2023-01-31 오후 5 55 52" src="https://user-images.githubusercontent.com/113918499/215714038-294af033-a9ad-435a-87c7-7cf6d14df970.png"> <img width="180" alt="스크린샷 2023-01-31 오후 6 00 43" src="https://user-images.githubusercontent.com/113918499/215715043-0b18805b-f727-43ea-a91f-b51de5b5a2bb.png">
+## <img width="200" alt="스크린샷 2023-01-31 오후 5 55 52" src="https://user-images.githubusercontent.com/113918499/215714038-294af033-a9ad-435a-87c7-7cf6d14df970.png"> <img width="200" alt="스크린샷 2023-01-31 오후 6 00 43" src="https://user-images.githubusercontent.com/113918499/215715043-0b18805b-f727-43ea-a91f-b51de5b5a2bb.png">
 
 아이디
 - 가입된 아이디 입력 시, 하단에 비밀번호 제시
