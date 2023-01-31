@@ -3,17 +3,17 @@
 <h1>🌏 Code</h1>
     <ul>
         <li>📧 [[Login, Sign up]]</li>
-        <li><a href="">😱 [[Find Id, Pw]]</a></li>
-        <li><a href="">⏹️ Bingo</a></li>
-        <li><a href="">🏠 Home</a></li>  
-        <li><a href="">▶️ Mypage</a></li>
+        <li>😱 [[Find Id, Pw]]</li>
+        <li>⏹️ [[Bingo Page]]</li>
+        <li>🏠 [[Home Page]]</li>  
+        <li>▶️ [[Mypage]]</li>
     </ul>
 
 <h1>🎨 Design</h1>
     <ul>
-        <li><a href="">📧 Login, Sign up</a></li>
-        <li><a href="">😱 Find Id, Pw</a></li>
-        <li><a href="">⏹️ Bingo</a></li>
-        <li><a href="">🏠 Home</a></li>  
-        <li><a href="">▶️ Mypage</a></li>
+        <li>📧 Login, Sign up Design</li>
+        <li>😱 Find Id, Pw Design</li>
+        <li>⏹️ Bingo Design</li>
+        <li>🏠 Home Design</li>  
+        <li>▶️ Mypage Design</li>
     </ul>    
