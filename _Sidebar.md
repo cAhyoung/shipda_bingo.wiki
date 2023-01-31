@@ -4,7 +4,7 @@
     <ul>
         <li>📧 [[Login, Sign up]]</li>
         <li>😱 [[Find Id, Pw]]</li>
-        <li>⏹️ [[Bingo Page]]</li>
+        <li>⏹️ [[Bingo]]</li>
         <li>🏠 [[Home Page]]</li>  
         <li>▶️ [[Mypage]]</li>
     </ul>
