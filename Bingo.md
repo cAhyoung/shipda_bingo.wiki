@@ -40,8 +40,23 @@ num : 배열 인덱스
 
 flag[num] 값을 반전시키고 true면(체크) 이미지 뷰를 보이게, false면(취소) 이미지 뷰를 안 보이게 설정함
 
-챌린지 배열의 0~2(레벨3의 경우 0~4)번째 요소는 웹 페이지를 띄워야 함
+챌린지 배열의 0에서 2번째(레벨3의 경우 0에서 4) 요소는 웹 페이지를 띄워야 함
 디비의 텍스트뷰+인덱스 값이 0~2라면 암시적 인텐트 사용
 
-## reset(tv : Array<TextView>, iv : Array<ImageView>, flag : Array<Boolean>)
-tv : 
+## reset(iv : Array<ImageView>, flag : Array<Boolean>)
+iv : 이미지 뷰 배열, 체크되면 표시되고 취소되면 사라짐
+flag : 빙고 체크 여부 배열
+
+모든 이미지 뷰의 visibility 속성을 invisible로 수정하고 flag를 false로 수정
+
+## bingoDetector (flag : Array<Boolean>) : Int 
+flag : 빙고 체크 여부 배열
+
+1차원 배열인 flag를 2차원 배열에 저장하고, 행 빙고, 열 빙고, 대각선 빙고를 체크해서 빙고 개수를 리턴
+
+## levelUp(bingoNum : Int, lv : Int, context: Context) : Int
+bingoNum : 빙고 개수
+lv : 유저 레벨
+context : 대화상자를 띄울 컨텍스트
+
+bingoNum이 4 이상이면 레벨을 1 증가하고 레벨업했다는 대화상자를 띄움
