@@ -9,7 +9,7 @@
 리셋버튼을 누르면 왼쪽 그림처럼 '0 STEPS' 상태로 돌아옴
 
 
-#배너
+# 배너
 
 ![배너](https://user-images.githubusercontent.com/93758304/215695428-df14aa05-89a4-4186-8ba0-4a719779d24a.png)
 
