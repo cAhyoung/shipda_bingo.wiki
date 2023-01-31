@@ -2,7 +2,7 @@
 
 <h1>🌏 Code</h1>
     <ul>
-        <li>📧 [[로그인, 회원가입]]</li>
+        <li>📧 [[Login, Sign up]]</li>
         <li><a href="">😱 Find Id, Pw</a></li>
         <li><a href="">⏹️ Bingo</a></li>
         <li><a href="">🏠 Home</a></li>  
