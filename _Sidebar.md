@@ -3,7 +3,7 @@
 <h1>🌏 Code</h1>
     <ul>
         <li>📧 [[Login, Sign up]]</li>
-        <li><a href="">😱 Find Id, Pw</a></li>
+        <li><a href="">😱 [[Find Id, Pw]]</a></li>
         <li><a href="">⏹️ Bingo</a></li>
         <li><a href="">🏠 Home</a></li>  
         <li><a href="">▶️ Mypage</a></li>
