@@ -11,9 +11,9 @@
 
 <h1>🎨 Design</h1>
     <ul>
-        <li>📧 Login, Sign up Design</li>
-        <li>😱 Find Id, Pw Design</li>
-        <li>⏹️ Bingo Design</li>
-        <li>🏠 Home Design</li>  
-        <li>▶️ Mypage Design</li>
+        <li>📧 [[Login, Sign up Design]]</li>
+        <li>😱 [[Find Id, Pw Design]]</li>
+        <li>⏹️ [[Bingo Design]]</li>
+        <li>🏠 [[Home Design]]</li>  
+        <li>▶️ [[Mypage Design]]</li>
     </ul>    
