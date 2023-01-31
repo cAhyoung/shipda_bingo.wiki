@@ -1,5 +1,5 @@
 # 로그인
-## <img width="180" alt="로그인" src="https://user-images.githubusercontent.com/113918499/215705771-dc4491f4-0942-483f-b8b0-22bc98938842.png">
+## <img width="200" alt="로그인" src="https://user-images.githubusercontent.com/113918499/215705771-dc4491f4-0942-483f-b8b0-22bc98938842.png">
    
 화면 상단
   - 앱 로고 배치
@@ -14,7 +14,7 @@
   - 버튼을 누르면 홈 액티비티 이동하여 앱 사용이 가능함
 
 # 회원가입
-## <img width="180" alt="스크린샷 2023-01-31 오후 5 16 20" src="https://user-images.githubusercontent.com/113918499/215709059-f8c19efe-2c76-44b1-a70a-3a8a00caf609.png"> <img width="180" alt="스크린샷 2023-01-31 오후 5 45 12" src="https://user-images.githubusercontent.com/113918499/215713240-0f535c8c-1275-417c-9909-687a4079cdcd.png">
+## <img width="200" alt="스크린샷 2023-01-31 오후 5 16 20" src="https://user-images.githubusercontent.com/113918499/215709059-f8c19efe-2c76-44b1-a70a-3a8a00caf609.png"> <img width="200" alt="스크린샷 2023-01-31 오후 5 45 12" src="https://user-images.githubusercontent.com/113918499/215713240-0f535c8c-1275-417c-9909-687a4079cdcd.png">
 
 
 
