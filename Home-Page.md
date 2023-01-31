@@ -1,7 +1,7 @@
 ## 1. 만보기
 
 ## 2. 자동 슬라이드 배너
-- Viewpager2를 이용하여 슬라이드 배너 만들기
+- Viewpager2를 이용하여 슬라이드 배너를 만들어줌
 ```kotlin
 import android.view.LayoutInflater
 import android.view.ViewGroup
