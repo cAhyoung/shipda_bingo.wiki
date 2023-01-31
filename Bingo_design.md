@@ -2,7 +2,7 @@
 
 # 빙고 상단
 
-![빙고상단](https://user-images.githubusercontent.com/93758304/215695868-ca046fa0-ed08-400c-9757-2702042cd403.png)
+![빙고상단](https://user-images.githubusercontent.com/93758304/215718622-e9511270-434b-481f-a26b-cee642d0b661.png)
 
 우리 앱의 이름인 '쉽다빙고'의 뜻을 크게 적어, 우리가 전하고자하는 주제를 확실히 하였음
 
